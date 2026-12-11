@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-10T16:42:01.584745+00:00",
+  "generated_at": "2026-12-11T07:21:54.307085+00:00",
   "benchmark": {
     "symbol": "^NSEI",
     "name": "NIFTY 50",
-    "latest_close": 25719.45,
-    "latest_date": "2026-12-10",
+    "latest_close": 25858.3,
+    "latest_date": "2026-12-11",
     "returns": {
       "3M": {
-        "return_pct": 9.55,
-        "cagr_pct": 44.16,
-        "start_date": "2026-09-10"
+        "return_pct": 10.51,
+        "cagr_pct": 49.33,
+        "start_date": "2026-09-11"
       },
       "6M": {
-        "return_pct": 11.04,
-        "cagr_pct": 23.38,
-        "start_date": "2026-06-11"
+        "return_pct": 9.46,
+        "cagr_pct": 19.88,
+        "start_date": "2026-06-12"
       },
       "1Y": {
-        "return_pct": -0.15,
-        "cagr_pct": -0.15,
-        "start_date": "2025-12-10"
+        "return_pct": -0.16,
+        "cagr_pct": -0.16,
+        "start_date": "2025-12-11"
       },
       "3Y": {
-        "return_pct": 22.49,
-        "cagr_pct": 7.0,
-        "start_date": "2023-12-11"
+        "return_pct": 23.69,
+        "cagr_pct": 7.34,
+        "start_date": "2023-12-12"
       }
     },
     "history": [
-      {
-        "date": "2021-12-10",
-        "close": 17511.3
-      },
       {
         "date": "2021-12-17",
         "close": 16985.2
@@ -1074,7 +1070,7 @@
       },
       {
         "date": "2026-12-11",
-        "close": 25719.45
+        "close": 25858.3
       }
     ],
     "stale": false
@@ -1083,35 +1079,31 @@
     {
       "symbol": "^CNXIT",
       "name": "NIFTY IT",
-      "latest_close": 34495.1,
-      "latest_date": "2026-12-10",
+      "latest_close": 34161.95,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": 19.4,
-          "cagr_pct": 103.63,
-          "start_date": "2026-09-10"
+          "return_pct": 18.12,
+          "cagr_pct": 95.02,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": 23.99,
-          "cagr_pct": 53.91,
-          "start_date": "2026-06-11"
+          "return_pct": 22.9,
+          "cagr_pct": 51.22,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": -8.72,
-          "cagr_pct": -8.72,
-          "start_date": "2025-12-10"
+          "return_pct": -10.33,
+          "cagr_pct": -10.33,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": 2.93,
-          "cagr_pct": 0.97,
-          "start_date": "2023-12-11"
+          "return_pct": 1.99,
+          "cagr_pct": 0.66,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 35939.6
-        },
         {
           "date": "2021-12-17",
           "close": 36647.9
@@ -2154,49 +2146,45 @@
         },
         {
           "date": "2026-12-11",
-          "close": 34495.1
+          "close": 34161.95
         }
       ],
       "stale": false,
       "alpha": {
-        "3M": 9.85,
-        "6M": 12.95,
-        "1Y": -8.57,
-        "3Y": -19.56
+        "3M": 7.61,
+        "6M": 13.44,
+        "1Y": -10.17,
+        "3Y": -21.7
       }
     },
     {
       "symbol": "^CNXAUTO",
       "name": "NIFTY AUTO",
-      "latest_close": 28235.9,
-      "latest_date": "2026-12-10",
+      "latest_close": 28539.5,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": 2.52,
-          "cagr_pct": 10.51,
-          "start_date": "2026-09-10"
+          "return_pct": 4.52,
+          "cagr_pct": 19.42,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": 9.48,
-          "cagr_pct": 19.92,
-          "start_date": "2026-06-11"
+          "return_pct": 8.54,
+          "cagr_pct": 17.86,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": 3.21,
-          "cagr_pct": 3.21,
-          "start_date": "2025-12-10"
+          "return_pct": 3.18,
+          "cagr_pct": 3.18,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": 58.16,
-          "cagr_pct": 16.51,
-          "start_date": "2023-12-11"
+          "return_pct": 61.0,
+          "cagr_pct": 17.2,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 11080.05
-        },
         {
           "date": "2021-12-17",
           "close": 10678.65
@@ -3239,49 +3227,45 @@
         },
         {
           "date": "2026-12-11",
-          "close": 28235.9
+          "close": 28539.5
         }
       ],
       "stale": false,
       "alpha": {
-        "3M": -7.03,
-        "6M": -1.56,
-        "1Y": 3.36,
-        "3Y": 35.67
+        "3M": -5.99,
+        "6M": -0.92,
+        "1Y": 3.34,
+        "3Y": 37.31
       }
     },
     {
       "symbol": "^CNXPHARMA",
       "name": "NIFTY PHARMA",
-      "latest_close": 30259.0,
-      "latest_date": "2026-12-10",
+      "latest_close": 30286.75,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": 13.94,
-          "cagr_pct": 68.81,
-          "start_date": "2026-09-10"
+          "return_pct": 14.15,
+          "cagr_pct": 70.03,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": 24.49,
-          "cagr_pct": 55.16,
-          "start_date": "2026-06-11"
+          "return_pct": 24.23,
+          "cagr_pct": 54.51,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": 34.12,
-          "cagr_pct": 34.12,
-          "start_date": "2025-12-10"
+          "return_pct": 32.93,
+          "cagr_pct": 32.93,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": 88.65,
-          "cagr_pct": 23.56,
-          "start_date": "2023-12-11"
+          "return_pct": 89.72,
+          "cagr_pct": 23.8,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 13446.1
-        },
         {
           "date": "2021-12-17",
           "close": 13230.7
@@ -4324,49 +4308,45 @@
         },
         {
           "date": "2026-12-11",
-          "close": 30259.0
+          "close": 30286.75
         }
       ],
       "stale": false,
       "alpha": {
-        "3M": 4.39,
-        "6M": 13.45,
-        "1Y": 34.27,
-        "3Y": 66.16
+        "3M": 3.64,
+        "6M": 14.77,
+        "1Y": 33.09,
+        "3Y": 66.03
       }
     },
     {
       "symbol": "^CNXFMCG",
       "name": "NIFTY FMCG",
-      "latest_close": 49034.35,
-      "latest_date": "2026-12-10",
+      "latest_close": 49026.3,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": 8.52,
-          "cagr_pct": 38.8,
-          "start_date": "2026-09-10"
+          "return_pct": 8.82,
+          "cagr_pct": 40.34,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": 1.06,
-          "cagr_pct": 2.13,
-          "start_date": "2026-06-11"
+          "return_pct": 0.41,
+          "cagr_pct": 0.82,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": -10.04,
-          "cagr_pct": -10.04,
-          "start_date": "2025-12-10"
+          "return_pct": -10.24,
+          "cagr_pct": -10.24,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": -9.16,
-          "cagr_pct": -3.15,
-          "start_date": "2023-12-11"
+          "return_pct": -8.94,
+          "cagr_pct": -3.07,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 38189.55
-        },
         {
           "date": "2021-12-17",
           "close": 36438.0
@@ -5409,49 +5389,45 @@
         },
         {
           "date": "2026-12-11",
-          "close": 49034.35
+          "close": 49026.3
         }
       ],
       "stale": false,
       "alpha": {
-        "3M": -1.03,
-        "6M": -9.98,
-        "1Y": -9.89,
-        "3Y": -31.65
+        "3M": -1.69,
+        "6M": -9.05,
+        "1Y": -10.08,
+        "3Y": -32.63
       }
     },
     {
       "symbol": "^CNXMETAL",
       "name": "NIFTY METAL",
-      "latest_close": 11744.85,
-      "latest_date": "2026-12-10",
+      "latest_close": 11621.55,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": -11.73,
-          "cagr_pct": -39.36,
-          "start_date": "2026-09-10"
+          "return_pct": -10.6,
+          "cagr_pct": -36.19,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": -7.76,
-          "cagr_pct": -14.96,
-          "start_date": "2026-06-11"
+          "return_pct": -9.59,
+          "cagr_pct": -18.31,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": 15.61,
-          "cagr_pct": 15.61,
-          "start_date": "2025-12-10"
+          "return_pct": 13.19,
+          "cagr_pct": 13.19,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": 57.87,
-          "cagr_pct": 16.44,
-          "start_date": "2023-12-11"
+          "return_pct": 55.73,
+          "cagr_pct": 15.91,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 5658.9
-        },
         {
           "date": "2021-12-17",
           "close": 5476.8
@@ -6494,49 +6470,45 @@
         },
         {
           "date": "2026-12-11",
-          "close": 11744.85
+          "close": 11621.55
         }
       ],
       "stale": false,
       "alpha": {
-        "3M": -21.28,
-        "6M": -18.8,
-        "1Y": 15.76,
-        "3Y": 35.38
+        "3M": -21.11,
+        "6M": -19.05,
+        "1Y": 13.35,
+        "3Y": 32.04
       }
     },
     {
       "symbol": "^CNXENERGY",
       "name": "NIFTY ENERGY",
-      "latest_close": 36734.0,
-      "latest_date": "2026-12-10",
+      "latest_close": 36628.2,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": -3.9,
-          "cagr_pct": -14.74,
-          "start_date": "2026-09-10"
+          "return_pct": -3.45,
+          "cagr_pct": -13.12,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": -4.97,
-          "cagr_pct": -9.72,
-          "start_date": "2026-06-11"
+          "return_pct": -6.67,
+          "cagr_pct": -12.92,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": 6.06,
-          "cagr_pct": 6.06,
-          "start_date": "2025-12-10"
+          "return_pct": 5.4,
+          "cagr_pct": 5.4,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": 14.71,
-          "cagr_pct": 4.68,
-          "start_date": "2023-12-11"
+          "return_pct": 15.9,
+          "cagr_pct": 5.04,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 23429.95
-        },
         {
           "date": "2021-12-17",
           "close": 22755.75
@@ -7579,49 +7551,45 @@
         },
         {
           "date": "2026-12-11",
-          "close": 36734.0
+          "close": 36628.2
         }
       ],
       "stale": false,
       "alpha": {
-        "3M": -13.45,
-        "6M": -16.01,
-        "1Y": 6.21,
-        "3Y": -7.78
+        "3M": -13.96,
+        "6M": -16.13,
+        "1Y": 5.56,
+        "3Y": -7.79
       }
     },
     {
       "symbol": "^NSEBANK",
       "name": "NIFTY BANK",
-      "latest_close": 63869.55,
-      "latest_date": "2026-12-10",
+      "latest_close": 64220.6,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": 13.1,
-          "cagr_pct": 63.84,
-          "start_date": "2026-09-10"
+          "return_pct": 13.45,
+          "cagr_pct": 65.89,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": 15.75,
-          "cagr_pct": 34.1,
-          "start_date": "2026-06-11"
+          "return_pct": 13.03,
+          "cagr_pct": 27.86,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": 8.33,
-          "cagr_pct": 8.33,
-          "start_date": "2025-12-10"
+          "return_pct": 8.46,
+          "cagr_pct": 8.46,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": 34.99,
-          "cagr_pct": 10.52,
-          "start_date": "2023-12-11"
+          "return_pct": 36.36,
+          "cagr_pct": 10.89,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 37105.22
-        },
         {
           "date": "2021-12-17",
           "close": 35618.23
@@ -8664,49 +8632,45 @@
         },
         {
           "date": "2026-12-11",
-          "close": 63869.55
+          "close": 64220.6
         }
       ],
       "stale": false,
       "alpha": {
-        "3M": 3.55,
-        "6M": 4.71,
-        "1Y": 8.48,
-        "3Y": 12.5
+        "3M": 2.94,
+        "6M": 3.57,
+        "1Y": 8.62,
+        "3Y": 12.67
       }
     },
     {
       "symbol": "NIFTY_FIN_SERVICE.NS",
       "name": "NIFTY FIN SERVICE",
-      "latest_close": 28524.75,
-      "latest_date": "2026-12-10",
+      "latest_close": 28797.4,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": 11.77,
-          "cagr_pct": 56.27,
-          "start_date": "2026-09-10"
+          "return_pct": 12.73,
+          "cagr_pct": 61.71,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": 13.41,
-          "cagr_pct": 28.71,
-          "start_date": "2026-06-11"
+          "return_pct": 11.0,
+          "cagr_pct": 23.28,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": 4.09,
-          "cagr_pct": 4.09,
-          "start_date": "2025-12-10"
+          "return_pct": 4.48,
+          "cagr_pct": 4.48,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": 34.46,
-          "cagr_pct": 10.37,
-          "start_date": "2023-12-11"
+          "return_pct": 36.01,
+          "cagr_pct": 10.8,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 18165.55
-        },
         {
           "date": "2021-12-17",
           "close": 17280.7
@@ -9749,49 +9713,45 @@
         },
         {
           "date": "2026-12-11",
-          "close": 28524.75
+          "close": 28797.4
         }
       ],
       "stale": false,
       "alpha": {
         "3M": 2.22,
-        "6M": 2.37,
-        "1Y": 4.24,
-        "3Y": 11.97
+        "6M": 1.54,
+        "1Y": 4.64,
+        "3Y": 12.32
       }
     },
     {
       "symbol": "^CNXREALTY",
       "name": "NIFTY REALTY",
-      "latest_close": 936.0,
-      "latest_date": "2026-12-10",
+      "latest_close": 937.6,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": 7.33,
-          "cagr_pct": 32.82,
-          "start_date": "2026-09-10"
+          "return_pct": 10.5,
+          "cagr_pct": 49.26,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": 25.92,
-          "cagr_pct": 58.75,
-          "start_date": "2026-06-11"
+          "return_pct": 21.83,
+          "cagr_pct": 48.59,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": 8.0,
-          "cagr_pct": 8.0,
-          "start_date": "2025-12-10"
+          "return_pct": 7.38,
+          "cagr_pct": 7.38,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": 25.65,
-          "cagr_pct": 7.91,
-          "start_date": "2023-12-11"
+          "return_pct": 28.1,
+          "cagr_pct": 8.6,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 519.4
-        },
         {
           "date": "2021-12-17",
           "close": 475.95
@@ -10834,15 +10794,15 @@
         },
         {
           "date": "2026-12-11",
-          "close": 936.0
+          "close": 937.6
         }
       ],
       "stale": false,
       "alpha": {
-        "3M": -2.22,
-        "6M": 14.88,
-        "1Y": 8.15,
-        "3Y": 3.16
+        "3M": -0.01,
+        "6M": 12.37,
+        "1Y": 7.54,
+        "3Y": 4.41
       }
     },
     {
@@ -11892,44 +11852,40 @@
       ],
       "stale": true,
       "alpha": {
-        "3M": -8.43,
-        "6M": 5.41,
-        "1Y": -5.46,
-        "3Y": -57.03
+        "3M": -9.39,
+        "6M": 6.99,
+        "1Y": -5.45,
+        "3Y": -58.23
       }
     },
     {
       "symbol": "^CNXPSUBANK",
       "name": "NIFTY PSU BANK",
-      "latest_close": 9790.1,
-      "latest_date": "2026-12-10",
+      "latest_close": 9742.4,
+      "latest_date": "2026-12-11",
       "returns": {
         "3M": {
-          "return_pct": 16.52,
-          "cagr_pct": 84.66,
-          "start_date": "2026-09-10"
+          "return_pct": 16.68,
+          "cagr_pct": 85.64,
+          "start_date": "2026-09-11"
         },
         "6M": {
-          "return_pct": 17.9,
-          "cagr_pct": 39.12,
-          "start_date": "2026-06-11"
+          "return_pct": 14.23,
+          "cagr_pct": 30.58,
+          "start_date": "2026-06-12"
         },
         "1Y": {
-          "return_pct": 19.49,
-          "cagr_pct": 19.49,
-          "start_date": "2025-12-10"
+          "return_pct": 18.3,
+          "cagr_pct": 18.3,
+          "start_date": "2025-12-11"
         },
         "3Y": {
-          "return_pct": 76.27,
-          "cagr_pct": 20.8,
-          "start_date": "2023-12-11"
+          "return_pct": 75.38,
+          "cagr_pct": 20.59,
+          "start_date": "2023-12-12"
         }
       },
       "history": [
-        {
-          "date": "2021-12-10",
-          "close": 2796.45
-        },
         {
           "date": "2021-12-17",
           "close": 2579.35
@@ -12972,15 +12928,15 @@
         },
         {
           "date": "2026-12-11",
-          "close": 9790.1
+          "close": 9742.4
         }
       ],
       "stale": false,
       "alpha": {
-        "3M": 6.97,
-        "6M": 6.86,
-        "1Y": 19.64,
-        "3Y": 53.78
+        "3M": 6.17,
+        "6M": 4.77,
+        "1Y": 18.46,
+        "3Y": 51.69
       }
     }
   ],
