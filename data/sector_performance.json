@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:55:54.600019+00:00",
+  "generated_at": "2026-12-12T07:18:02.577839+00:00",
   "benchmark": {
     "symbol": "^NSEI",
     "name": "NIFTY 50",
@@ -1079,7 +1079,7 @@
     {
       "symbol": "^CNXIT",
       "name": "NIFTY IT",
-      "latest_close": 34191.6,
+      "latest_close": 34191.65,
       "latest_date": "2026-12-11",
       "returns": {
         "3M": {
@@ -2146,7 +2146,7 @@
         },
         {
           "date": "2026-12-11",
-          "close": 34191.6
+          "close": 34191.65
         }
       ],
       "stale": false,
